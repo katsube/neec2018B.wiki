@@ -1,1 +1,74 @@
-Welcome to the neec2018B wiki!
+日本工学院八王子専門学校 ゲームクリエイター科 3年  
+2017年度「モバイルプログラミング2」「モバイルプログラミング実習2」のWikiページです。
+
+## 授業概要
+1. [[シラバス]]
+1. [[評価方法]]
+1. [[教科書]]
+1. 出欠確認
+    * 出欠確認用の用紙を配布するので学籍番号と氏名を記述し授業終了時に提出。
+	* 授業終了時以外には受領しません
+1. 持ち物
+    * 筆記用具
+    * [[想定環境]]を満たすPC
+    * [[教科書]]
+	* イヤホンまたはヘッドホン(任意)
+
+## 環境設定
+1. [[想定環境]]
+    * 本講義の想定端末。スペックが満たない場合は各自工夫してください。
+1. [[セットアップ]]
+    * 一番最初に行う設定です。
+
+## チュートリアル
+### サーバ
+1. [[Linuxの使い方]]
+    * [[Linuxコマンド]]
+1. [[Apacheの使い方]]
+1. [[PHPのはじめ方]]
+
+### クライアント
+1. [[HTMLのはじめ方]]
+1. [[CSSのはじめ方]]
+1. [[JavaScriptのはじめ方]]
+
+### VCS
+1. [[Gitの始め方]]
+1. [[GitHubの始め方]]
+
+## ドキュメント
+1. HTML
+    * [W3C](https://www.w3.org/TR/html5/) | [日本語訳](https://momdo.github.io/html5/Overview.html)
+    * [MDN](https://developer.mozilla.org/ja/docs/Web/HTML)
+1. CSS
+    * [MDN](https://developer.mozilla.org/ja/docs/Web/CSS/Reference)
+1. JavaScript
+    * [MDN](https://developer.mozilla.org/ja/docs/Web/JavaScript)
+1. PHP
+    * [php.net](http://php.net/manual/ja/)
+1. MySQL
+    * [MySQL.com](https://dev.mysql.com/doc/refman/5.6/ja/)
+
+## 素材
+* 画像
+    1. [ジュエルセイバー](http://www.jewel-s.jp/download/)
+    1. [ゆるドラシル](http://yurudora.com/tkool/)
+* ビッグデータ
+    1. [情報学研究データリポジトリ](http://www.nii.ac.jp/dsc/idr/index.html)
+
+
+## スライド・配布物
+| 回  | 日付   | スライド  | 配布物 | 午前内容   | 午後内容         |
+|:---:| ----- | :------: |:-----:| -------- | --------------- |
+| 1   | 10-22 |    -     |   -   | 環境構築  | HTML/CSS         |
+| 2   | 10-29 |    -     |   -   | JS       | JS              |
+| 3   | 11-05 |    -     |   -   | PHP      | FORM/ファイル処理 |
+| 4   | 11-12 |    -     |   -   | Git      | Cookie/セッション |
+| 5   | 11-19 |    -     |   -   | Ajax     | RESTfulAPI/JSON |
+| 6   | 11-26 |    -     |   -   | DB1      | PHP/MySQL1      |
+| 7   | 12-03 |    -     |   -   | DB2      | PHP/MySQL2      |
+| 8   | 12-10 |    -     |   -   | DB3      | PHP/MySQL3      |
+| 9   | 12-17 |    -     |   -   | チーム製作 | チーム製作        |
+|10   | 01-07 |    -     |   -   | チーム製作 | チーム製作       |
+|11   | 01-21 |    -     |   -   | チーム製作 | チーム製作       |
+|12   | 01-28 |    -     |   -   | 発表準備   | 発表            |
