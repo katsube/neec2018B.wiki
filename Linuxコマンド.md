@@ -87,7 +87,7 @@ neec      9467  0.0  0.1 151032  1828 pts/0    R+   02:49   0:00 ps aux
 ```bash
 [neec@localhost ~]$ top
 ```
-![top](/katsube/neec2017B/wiki/image/linuxcom_top.png)
+![top](image/linuxcom_top.png)
 
 * `Shift+p`でCPU使用率の多いプロセス順に表示
 * `Shift+m`でメモリ使用率の多いプロセス順に表示
