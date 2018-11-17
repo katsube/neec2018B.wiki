@@ -64,7 +64,7 @@
 | 2   | 10-29 | [AM](slide/20181029_AM.pdf) [PM](slide/20181029_PM.pdf)     | [AM](file/20181029AM.zip) [PM](file/20181029PM.zip)   | JS       | JS              |
 | 3   | 11-05 |  [AM](slide/20181105_AM.pdf) [PM](slide/20181105_PM.pdf) |   -   | PHP      | FORM/ファイル処理 |
 | 4   | 11-12 | [AM](slide/20181112_AM.pdf) [PM](slide/20181112_PM.pdf) |   [AM](file/20181112AM.zip)   | Git      | Cookie/セッション |
-| 5   | 11-19 |    -     |   -   | Ajax     | RESTfulAPI/JSON |
+| 5   | 11-19 | [AM](slide/20181119_AM.pdf) [PM](slide/20181119_PM.pdf) |   [AM](file/20181119AM.zip)| Ajax     | RESTfulAPI/JSON |
 | 6   | 11-26 |    -     |   -   | DB1      | PHP/MySQL1      |
 | 7   | 12-03 |    -     |   -   | DB2      | PHP/MySQL2      |
 | 8   | 12-10 |    -     |   -   | DB3      | PHP/MySQL3      |
