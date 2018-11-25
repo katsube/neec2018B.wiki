@@ -76,7 +76,7 @@
 ## 理解度チェック
 | 回  | 日付   | 内容  | PDF | 
 |:---:| ----- | ------ |:-----:| 
-| 1   | 10-29 | Linux基礎1 | [DL](check/check_1st.pdf) |
+| 1   | 10-29 | Linux | [DL](check/check_1st.pdf) |
 | 2   | 11-12 | Git | [DL](check/check_2nd.pdf) |
 | 3   | 11-26 | DB/SQL | [DL](check/check_3rd.pdf) |
 | 4   | 12-10 | PHP | [DL](check/check_4th.zip) |
