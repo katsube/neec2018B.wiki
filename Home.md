@@ -37,6 +37,9 @@
 1. [[Gitの始め方]]
 1. [[GitHubの始め方]]
 
+### SSH
+1. [[SSHのはじめ方]]
+
 ## ドキュメント
 1. HTML
     * [W3C](https://www.w3.org/TR/html5/) | [日本語訳](https://momdo.github.io/html5/Overview.html)
