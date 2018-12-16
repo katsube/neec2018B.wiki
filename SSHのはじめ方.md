@@ -42,7 +42,7 @@
 ![コンパネ](image/ssh_windows_2.png)
 1. "Path"を選択し「編集」ボタンをクリック  
 ![コンパネ](image/ssh_windows_3.png)
-1.「新規」ボタンをクリックし、先ほどOpenSSHを設置したパスを記入、「OK」ボタンを押しこれまで開いたウィンドウをすべて閉じる  
+1. 「新規」ボタンをクリックし、先ほどOpenSSHを設置したパスを記入、「OK」ボタンを押しこれまで開いたウィンドウをすべて閉じる  
 ![コンパネ](image/ssh_windows_4.png)
 
 ### 使い方
@@ -51,6 +51,11 @@
 ![PowerShell](image/ssh_windows_5.png)
 
 文字コードをUTF-8にするため、最初に`chcp 65001`と打ち込む(これは毎回行ってください)
+
+```shellsession
+PS C:\Users\katsube> chcp 65001
+```
+
 
 #### ログイン
 サーバにログインします。以下のようにコマンドをうち、パスワードを入力します。学籍番号の部分は自分の物に置き換えてください。
@@ -76,8 +81,6 @@ G099A9999@neecbox.net's password:
 成功するとWelcomeメッセージが表示され、コマンドの入力を促す画面になります。
 
 ```shellsession
-Last failed login: Sun Dec 16 15:49:54 JST 2018 from dcm2-119-241-50-169.tky.mesh.ad.jp on ssh:notty
-There was 1 failed login attempt since the last successful login.
 Last login: Sun Dec 16 15:30:32 2018 from dcm2-119-241-50-169.tky.mesh.ad.jp
 
        __|  __|_  )
@@ -103,7 +106,7 @@ https://aws.amazon.com/amazon-linux-ami/2018.03-release-notes/
 
 ### 使い方
 #### Terminalの起動
-授業中から行った通り、デスクトップにあるアイコンや、上部のメニューから起動します。文字コードは最初からUTF-8に設定されていますのでWinodwsのように変更を行う必要もありません。
+授業中に行った通り、デスクトップにあるアイコンや、上部のメニューから起動します。文字コードは最初からUTF-8に設定されていますのでWinodwsのように変更を行う必要もありません。
 
 #### ログイン
 サーバにログインします。以下のようにコマンドをうち、パスワードを入力します。学籍番号の部分は自分の物に置き換えてください。
@@ -115,8 +118,6 @@ $ ssh G099A9999@neecbox.net
 成功するとWelcomeメッセージが表示され、コマンドの入力を促す画面になります。
 
 ```shellsession
-Last failed login: Sun Dec 16 15:49:54 JST 2018 from dcm2-119-241-50-169.tky.mesh.ad.jp on ssh:notty
-There was 1 failed login attempt since the last successful login.
 Last login: Sun Dec 16 15:30:32 2018 from dcm2-119-241-50-169.tky.mesh.ad.jp
 
        __|  __|_  )
@@ -155,10 +156,10 @@ htdocs  logs
 access_log.txt  error_log.txt
 ```
 
-閲覧するには`cat`, `head`, `tail`, `grep`などのコマンドなどを利用します。量が多い場合はパイプをうまく利用しましょう。
+閲覧するには`cat`, `head`, `tail`, `grep`などのコマンドなどを利用します。量が多い場合はパイプなどをうまく利用しましょう。
 
 ### PHP
-ファイルの拡張を`.php`とするとPHPとして動かすことが可能です。逆に拡張子が異なる場合はPHPとして動きませんので注意してください。
+ファイルの拡張子を`.php`とするとPHPとして動かすことが可能です。逆に拡張子が異なる場合はPHPとして動きませんので注意してください。
 
 ### PHPからデータベースへアクセスする
 授業中のサンプルがそのまま動きます。  
@@ -226,3 +227,6 @@ GitHubへpushしたデータを新たに取ってきたい場合は、サーバ�
 $ cd htdocs/chat
 $ git pull
 ```
+
+GitHubで2段階認証の設定をしている場合は、「Personal Access Token」が必要になります。以下のページにある「HTTPSでつないでいる場合」の項目を読んで設定を行ってください。
+[https://blog.katsubemakito.net/articles/github-2factor-authentication](https://blog.katsubemakito.net/articles/github-2factor-authentication)
