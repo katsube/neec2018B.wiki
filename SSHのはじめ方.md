@@ -228,5 +228,6 @@ $ cd htdocs/chat
 $ git pull
 ```
 
+#### 2段階認証の設定をしている場合
 GitHubで2段階認証の設定をしている場合は、「Personal Access Token」が必要になります。以下のページにある「HTTPSでつないでいる場合」の項目を読んで設定を行ってください。
 [https://blog.katsubemakito.net/articles/github-2factor-authentication](https://blog.katsubemakito.net/articles/github-2factor-authentication)
