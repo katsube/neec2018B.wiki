@@ -44,17 +44,14 @@
 1. [[発表のテンプレ]]
 
 ## ドキュメント
-1. HTML
-    * [W3C](https://www.w3.org/TR/html5/) | [日本語訳](https://momdo.github.io/html5/Overview.html)
-    * [MDN](https://developer.mozilla.org/ja/docs/Web/HTML)
-1. CSS
-    * [MDN](https://developer.mozilla.org/ja/docs/Web/CSS/Reference)
-1. JavaScript
-    * [MDN](https://developer.mozilla.org/ja/docs/Web/JavaScript)
-1. PHP
-    * [php.net](http://php.net/manual/ja/)
-1. MySQL
-    * [MySQL.com](https://dev.mysql.com/doc/refman/5.6/ja/)
+
+| 技術  | ドキュメント             |
+| ---- | -------------------- |
+| HTML | [MDN](https://developer.mozilla.org/ja/docs/Web/HTML) |
+| CSS  | [MDN](https://developer.mozilla.org/ja/docs/Web/CSS/Reference) |
+| JavaScript | [MDN](https://developer.mozilla.org/ja/docs/Web/JavaScript) |
+| PHP   | [php.net](http://php.net/manual/ja/) |
+| MySQL | [MySQL.com](https://dev.mysql.com/doc/refman/5.6/ja/) |
 
 ## 素材
 * 画像
