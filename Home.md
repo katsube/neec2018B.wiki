@@ -74,7 +74,7 @@
 | 7   | 12-03 | [AM](slide/20181203_AM.pdf) [PM](slide/20181203_PM.pdf) | [AM](https://s3-ap-northeast-1.amazonaws.com/neec2017a/20181203AM.zip) | DB2      | PHP/MySQL2      |
 | 8   | 12-10 | [AM](slide/20181210_AM.pdf) [PM](slide/20181210_PM.pdf) |   -   | DB3      | PHP/MySQL3      |
 | 9   | 12-17 | [AM](slide/20181217_AM.pdf) |   -   | チーム製作 | チーム製作        |
-|10   | 01-07 |    -     |   -   | チーム製作 | チーム製作       |
+|10   | 01-07 | [AM](slide/20190107_AM.pdf) |   -   | チーム製作 | チーム製作       |
 |11   | 01-21 |    -     |   -   | チーム製作 | チーム製作       |
 |12   | 01-28 |    -     |   -   | 発表準備   | 発表            |
 
